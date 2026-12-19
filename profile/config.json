@@ -1,0 +1,59 @@
+{
+  "githubUsername": "dineshsmaz",
+  "shortName": "DINESH",
+  "role": "Full-stack developer building cinematic portfolio sites",
+  "location": "Add your city, country",
+  "photo": "profile/avatar.jpg",
+  "about": [
+    { "message": "Building polished web experiences", "date": "today" },
+    { "message": "Learning motion design and accessibility", "date": "this week" },
+    { "message": "Shipped a new portfolio experience", "date": "last month" },
+    { "message": "Started building on GitHub", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" }
+  ],
+  "projects": [
+    {
+      "name": "Project one",
+      "url": "https://github.com/dineshsmaz",
+      "description": "Replace this with a one-sentence project description.",
+      "language": "TypeScript",
+      "tags": ["Web", "Replace me"]
+    },
+    {
+      "name": "Project two",
+      "url": "https://github.com/dineshsmaz",
+      "description": "Replace this with a one-sentence project description.",
+      "language": "JavaScript",
+      "tags": ["Tool", "Replace me"]
+    },
+    {
+      "name": "Project three",
+      "url": "https://github.com/dineshsmaz",
+      "description": "Replace this with a one-sentence project description.",
+      "language": "Python",
+      "tags": ["Open source", "Replace me"]
+    },
+    {
+      "name": "Project four",
+      "url": "https://github.com/dineshsmaz",
+      "description": "Replace this with a one-sentence project description.",
+      "language": "TypeScript",
+      "tags": ["Experiment", "Replace me"]
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "url": "https://www.instagram.com/your-handle", "slug": "instagram" },
+    { "name": "GitHub", "url": "https://github.com/dineshsmaz", "slug": "github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/your-profile", "slug": "linkedin" },
+    { "name": "Email", "url": "mailto:you@example.com", "slug": "email" }
+  ]
+}

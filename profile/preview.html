@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,">
+<title>Profile cards preview</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 28px; background: #e8e0dc; color: #1e0b0c; font: 14px system-ui, sans-serif; }
+  main { display: grid; grid-template-columns: minmax(0, 1312px); gap: 24px; align-items: start; }
+  .theme { width: 100%; min-width: 0; padding: 16px; border-radius: 16px; background: #fbf3ec; overflow: hidden; }
+  .theme.dark { background: #140a0b; color: #fbf3ec; }
+  h1 { margin: 0 0 12px; font: 600 15px system-ui, sans-serif; }
+  .page { display: grid; width: 1280px; max-width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .page .full { grid-column: span 4; }
+  .page .half { grid-column: span 2; }
+  .page .link { grid-column: span 1; width: 94.5%; justify-self: start; }
+  img { display: block; width: 100%; height: auto; }
+</style>
+<main>
+    <section class="theme light">
+      <h1>Light mode · README width 1280px</h1>
+      <div class="page"><img class="full" src="cards/header-light.svg" alt="Profile header"><img class="full" src="cards/about-light.svg" alt="About log"><img class="full" src="cards/stack-light.svg" alt="Stack"><img class="half" src="cards/stats-light.svg" alt="Stats"><img class="half" src="cards/languages-light.svg" alt="Languages"><img class="full" src="cards/streak-light.svg" alt="Streak"><img class="full" src="cards/projects-heading-light.svg" alt="Projects heading"><img class="half" src="cards/project-1-light.svg" alt="Project one"><img class="half" src="cards/project-2-light.svg" alt="Project two"><img class="half" src="cards/project-3-light.svg" alt="Project three"><img class="half" src="cards/project-4-light.svg" alt="Project four"><img class="link" src="cards/link-1-light.svg" alt="Instagram"><img class="link" src="cards/link-2-light.svg" alt="GitHub"><img class="link" src="cards/link-3-light.svg" alt="LinkedIn"><img class="link" src="cards/link-4-light.svg" alt="Email"><img class="full" src="cards/footer-light.svg" alt="Footer"></div>
+    </section>
+    <section class="theme dark">
+      <h1>Dark mode · README width 1280px</h1>
+      <div class="page"><img class="full" src="cards/header-dark.svg" alt="Profile header"><img class="full" src="cards/about-dark.svg" alt="About log"><img class="full" src="cards/stack-dark.svg" alt="Stack"><img class="half" src="cards/stats-dark.svg" alt="Stats"><img class="half" src="cards/languages-dark.svg" alt="Languages"><img class="full" src="cards/streak-dark.svg" alt="Streak"><img class="full" src="cards/projects-heading-dark.svg" alt="Projects heading"><img class="half" src="cards/project-1-dark.svg" alt="Project one"><img class="half" src="cards/project-2-dark.svg" alt="Project two"><img class="half" src="cards/project-3-dark.svg" alt="Project three"><img class="half" src="cards/project-4-dark.svg" alt="Project four"><img class="link" src="cards/link-1-dark.svg" alt="Instagram"><img class="link" src="cards/link-2-dark.svg" alt="GitHub"><img class="link" src="cards/link-3-dark.svg" alt="LinkedIn"><img class="link" src="cards/link-4-dark.svg" alt="Email"><img class="full" src="cards/footer-dark.svg" alt="Footer"></div>
+    </section></main></html>
